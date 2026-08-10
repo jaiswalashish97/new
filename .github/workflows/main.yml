@@ -1,0 +1,10 @@
+name: ashish jaiswal
+on: 
+  push:
+    branches: [ main ]
+jobs:
+  demo:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Run a demo message
+        run: echo "hello work"
